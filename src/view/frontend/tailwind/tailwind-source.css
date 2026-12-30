@@ -1,19 +1,19 @@
 /**
  * @author      Andreas Knollmann
- * @copyright   2014-2024 Softwareentwicklung Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
  * @license     http://www.opensource.org/licenses/mit-license.php MIT
  */
 
-body > pre {
+.cache-usage-summary {
     background: #f6f6f6;
-    border: 1px solid #cccccc;
-    color: #111111;
-    margin: 0 0 10px;
-    padding: 10px;
+    border: 1px solid #ccc;
+    color: #111;
     font-size: 12px;
     line-height: 16px;
-    display: block;
-    word-wrap: break-word;
+    margin: 0 0 10px;
+    overflow-wrap: break-word;
+    padding: 10px;
+    white-space: pre-wrap;
 }
 
 .block-info {
@@ -24,23 +24,30 @@ body > pre {
     float: left;
 }
 
-.block-info .block-info-details .block-info-details-icon img {
+.block-info .block-info-details-icon {
+    background-color: #555;
+    border-radius: 50%;
+    color: #fff;
+    cursor: help;
+    display: inline-block;
+    font: italic bold 11px/15px serif;
+    height: 15px;
     margin: 2px;
-    content: url(https://cdn.onlinewebfonts.com/svg/img_151567.png);
+    text-align: center;
     width: 15px;
 }
 
-.block-info .block-info-details .block-info-details-content {
-    position: absolute;
-    margin-top: 2px;
-    border: #aaa 1px solid;
-    border-radius: 5px;
-    padding: 5px;
+.block-info .block-info-details-content {
     background-color: #fff;
+    border: 1px solid #aaa;
+    border-radius: 5px;
     color: #000;
+    margin-top: 2px;
+    padding: 5px;
+    position: absolute;
+    visibility: hidden;
     white-space: nowrap;
     z-index: 9999;
-    visibility: hidden;
 }
 
 .block-info .block-info-details:hover .block-info-details-content {
